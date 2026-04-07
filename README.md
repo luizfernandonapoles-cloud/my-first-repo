@@ -1,1 +1,3 @@
-# my-first-repo
+# Luiz Fernando V. Napoles
+BSIT 2E
+Gymrat
